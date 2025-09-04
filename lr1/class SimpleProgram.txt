@@ -1,0 +1,83 @@
+class SimpleProgram
+{
+    static List<Student> students = new List<Student>();
+
+    static void Main()
+    {
+        // Добавляем тестовых студентов
+        students.Add(new Student("Иванов", "Иван", "Иванович"));
+        students.Add(new Student("Петров", "Петр", "Петрович"));
+        students.Add(new Student("Сидорова", "Мария", "Ивановna"));
+        students.Add(new Student("Иванов", "Алексей", "Сергеевич"));
+
+        while (true)
+        {
+            Console.Clear();
+            Console.WriteLine("Поиск студентов по ФИО");
+            Console.WriteLine("Введите фамилию, имя или отчество:");
+            Console.WriteLine("(или 'все' чтобы показать всех)");
+            Console.Write("Поиск: ");
+
+            var input = Console.ReadLine();
+
+            if (input?.ToLower() == "все")
+            {
+                ShowAll();
+            }
+            else if (!string.IsNullOrWhiteSpace(input))
+            {
+                SearchStudents(input);
+            }
+
+            Console.WriteLine("\nНажмите Enter для нового поиска...");
+            Console.ReadLine();
+        }
+    }
+
+    static void SearchStudents(string searchText)
+    {
+        var found = students.Where(s =>
+            s.LastName.Contains(searchText, StringComparison.OrdinalIgnoreCase) ||
+            s.FirstName.Contains(searchText, StringComparison.OrdinalIgnoreCase) ||
+            s.MiddleName.Contains(searchText, StringComparison.OrdinalIgnoreCase)
+        ).ToList();
+
+        if (found.Count == 0)
+        {
+            Console.WriteLine("Студенты не найдены");
+        }
+        else
+        {
+            Console.WriteLine($"Найдено {found.Count} студентов:");
+            foreach (var student in found)
+            {
+                Console.WriteLine($"- {student}");
+            }
+        }
+    }
+
+    static void ShowAll()
+    {
+        Console.WriteLine("Все студенты:");
+        foreach (var student in students)
+        {
+            Console.WriteLine($"- {student}");
+        }
+    }
+}
+
+public struct Student
+{
+    public string LastName;
+    public string FirstName;
+    public string MiddleName;
+
+    public Student(string last, string first, string middle)
+    {
+        LastName = last;
+        FirstName = first;
+        MiddleName = middle;
+    }
+
+    public override string ToString() => $"{LastName} {FirstName} {MiddleName}";
+}

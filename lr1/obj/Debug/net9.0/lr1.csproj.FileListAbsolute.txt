@@ -1,0 +1,14 @@
+E:\Lovis\lr1\lr1\obj\Debug\net9.0\lr1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Lovis\lr1\lr1\obj\Debug\net9.0\lr1.AssemblyInfoInputs.cache
+E:\Lovis\lr1\lr1\obj\Debug\net9.0\lr1.AssemblyInfo.cs
+E:\Lovis\lr1\lr1\obj\Debug\net9.0\lr1.csproj.CoreCompileInputs.cache
+E:\Lovis\lr1\lr1\bin\Debug\net9.0\lr1.exe
+E:\Lovis\lr1\lr1\bin\Debug\net9.0\lr1.deps.json
+E:\Lovis\lr1\lr1\bin\Debug\net9.0\lr1.runtimeconfig.json
+E:\Lovis\lr1\lr1\bin\Debug\net9.0\lr1.dll
+E:\Lovis\lr1\lr1\bin\Debug\net9.0\lr1.pdb
+E:\Lovis\lr1\lr1\obj\Debug\net9.0\lr1.dll
+E:\Lovis\lr1\lr1\obj\Debug\net9.0\refint\lr1.dll
+E:\Lovis\lr1\lr1\obj\Debug\net9.0\lr1.pdb
+E:\Lovis\lr1\lr1\obj\Debug\net9.0\lr1.genruntimeconfig.cache
+E:\Lovis\lr1\lr1\obj\Debug\net9.0\ref\lr1.dll
