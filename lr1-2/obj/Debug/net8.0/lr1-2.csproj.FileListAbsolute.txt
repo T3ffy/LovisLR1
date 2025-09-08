@@ -12,3 +12,4 @@ E:\Lovis\lr1\lr1-2\obj\Debug\net8.0\refint\lr1-2.dll
 E:\Lovis\lr1\lr1-2\obj\Debug\net8.0\lr1-2.pdb
 E:\Lovis\lr1\lr1-2\obj\Debug\net8.0\lr1-2.genruntimeconfig.cache
 E:\Lovis\lr1\lr1-2\obj\Debug\net8.0\ref\lr1-2.dll
+E:\Lovis\lr1\lr1-2\obj\Debug\net8.0\lr1-2.sourcelink.json
